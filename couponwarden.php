@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       CouponWarden: New Customer and One Per Person Coupons for WooCommerce
- * Plugin URI:        https://github.com/hoseniqbal/couponwarden
+ * Plugin URI:        https://wardenplugins.com/plugins/couponwarden/
  * Description:       Makes welcome coupons work for new customers only and once per person, guests included, by matching email, phone and address. Warns you when a coupon leaks.
  * Version:           1.0.0
  * Requires at least: 6.2
